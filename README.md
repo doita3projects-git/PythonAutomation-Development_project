@@ -62,6 +62,8 @@ Python-Development-Project/
 **Doita Seth**
 
 <img width="736" height="1349" alt="WhatsApp Image 2026-08-07 at 3 17 21 AM" src="https://github.com/user-attachments/assets/c24b9167-872a-4d3f-acf3-12eaa43be528" />
+
+
 ## 🖼️ Visual Demonstrations
 
 | Execution Workflow | Terminal Output Preview |
